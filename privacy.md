@@ -76,6 +76,6 @@ effective date.
 
 ## 9. Contact
 
-Questions about this policy: [SUPPORT EMAIL]
+Questions about this policy: paallen97@gmail.com
 
 [Back to home](./)
